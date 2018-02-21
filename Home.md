@@ -26,4 +26,4 @@ Go to `~/catkin_ws/src/realsense_ros_camera`
 
 Follow instructions in **Video4Linux backend preparation** section from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md#video4linux-backend-preparation). (Make sure you are on the development branch.)
 
-Run sample code using the camera.
+c) Run sample code using the camera.
