@@ -1,4 +1,6 @@
-Welcome to the iKrfatR Depth Sensing wiki! Below are instructions to run ros on the Intel Real Sense Camera.
+Welcome to the iKrfatR Depth Sensing wiki! 
+
+Below are instructions to run ros on the Intel Real Sense Camera.
 
 **Step 1:** Download Source Code(zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`
 
