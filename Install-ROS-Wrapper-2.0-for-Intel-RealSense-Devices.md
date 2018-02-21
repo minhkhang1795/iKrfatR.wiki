@@ -1,16 +1,22 @@
 Welcome to the iKrfatR Depth Sensing wiki! 
 
+
+| Model         | Firmware      |
+| ------------- |:-------------:| 
+| D400          | 5.08.15.0 +   | 
+| SR300         | 3.10.10.0 +   |   
+
 Below are instructions to run ros on the Intel realsense Camera.
 
 **Step 1:** Download Source Code(zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`
 
 **Step 2:** Unzip the file and open the `README.MD` file in Atom/Sublime/Pycharm and follow the instructions.
 
-If the camera does not run after executing Step 2, perform the following steps because the current version (Jan 2018) of this ROS integration does not support Ubuntu LTS Kernel 4.10.0. Follow the steps below to change your kernel grade.
+If the camera does not run after executing Step 2, perform the following steps because the current version (Jan 2018) of this ROS integration does not support **Ubuntu LTS Kernel 4.10.0**. Follow the steps below to change your kernel grade.
 
 **Step 3:** 
 
-a) Downgrade your Ubuntu LTS Kernel to 4.10.0-x instructions:
+a) Downgrade your **Ubuntu LTS Kernel** to **4.10.0-x** instructions:
 
 In terminal:
 ```
