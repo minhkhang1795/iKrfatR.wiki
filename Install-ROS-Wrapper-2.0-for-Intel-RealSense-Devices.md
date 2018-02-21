@@ -8,7 +8,11 @@ Welcome to the iKrfatR Depth Sensing wiki!
 
 Below are instructions to run ros on the Intel realsense Camera.
 
-**Step 1:** Download Source Code(zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`
+Prerequisite: **librealsense**
+
+If not, follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md) to install librealsense.
+
+**Step 1:** Download Source Code(zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`.
 
 **Step 2:** Unzip the file and open the `README.MD` file in Atom/Sublime/Pycharm and follow the instructions.
 
