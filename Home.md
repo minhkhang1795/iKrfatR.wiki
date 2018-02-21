@@ -26,4 +26,10 @@ Go to `~/catkin_ws/src/realsense_ros_camera`
 
 Follow instructions in **Video4Linux backend preparation** section from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md#video4linux-backend-preparation). (Make sure you are on the development branch.)
 
-c) Run sample code using the camera.
+c) Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command:
+
+```bash
+roslaunch realsense_ros_camera rs_camera.launch
+```
+
+This will stream all camera sensors and publish on the appropriate ROS topics.
